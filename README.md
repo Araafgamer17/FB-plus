@@ -1,6 +1,6 @@
 # FB+
 
-A lightweight, distraction-free Android wrapper for Facebook (`com.araafgamer17.fb`) built with Kotlin. FB+ focuses on speed, clean navigation, and essential controls without heavy third-party bloat.
+A lightweight, distraction-free Android wrapper for Facebook built with `Kotlin`. FB+ focuses on speed, clean navigation, and essential controls without heavy third-party bloat.
 
 ## Overview
 
