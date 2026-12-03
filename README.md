@@ -19,7 +19,6 @@ FB+ wraps the mobile web experience in a compact Android client designed to stay
 ```text
 FB-plus/
   app/                 Main Android application module
-  builds/              Build output artifacts
   gradle/              Gradle wrapper files
   LICENSE              GNU General Public License v3.0
   README.md            Project documentation
