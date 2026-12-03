@@ -26,6 +26,8 @@ FB-plus/
   build.gradle.kts     Root Gradle build script
   gradle.properties    Gradle configuration properties
   gradlew              Unix/macOS Gradle wrapper script
+  gradlew.bat          Windows Gradle wrapper script
+  gradlew.sh           Shell script helper
   metadata.json        Project metadata
   settings.gradle.kts  Gradle project settings
 
@@ -35,7 +37,7 @@ FB-plus/
 
 1. Clone the repository to your local machine:
 ```bash
-git clone [https://github.com/Araafgamer17/FB-plus.git](https://github.com/Araafgamer17/FB-plus.git)
+git clone https://github.com/Araafgamer17/FB-plus.git
 
 ```
 
@@ -46,4 +48,10 @@ git clone [https://github.com/Araafgamer17/FB-plus.git](https://github.com/Araaf
 ./gradlew assembleDebug
 
 ```
-On Windows, you can also run .\gradlew.bat assembleDebug.
+
+
+On Windows, run:
+```bat
+.\gradlew.bat assembleDebug
+
+```
