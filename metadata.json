@@ -1,0 +1,6 @@
+{
+  "name": "FB+",
+  "description": "Lightweight, distraction-free mobile web wrapper for Facebook inspired by SlimSocial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
