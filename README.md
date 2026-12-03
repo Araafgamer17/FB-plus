@@ -39,8 +39,6 @@ git clone [https://github.com/Araafgamer17/FB-plus.git](https://github.com/Araaf
 
 ```
 
-On Windows, you can also run .\gradlew.bat assembleDebug.
-
 
 2. Open the project in Android Studio and allow Gradle to sync.
 3. Build and run the `app` module on a connected device or emulator, or run a Gradle build from the project root:
@@ -48,3 +46,4 @@ On Windows, you can also run .\gradlew.bat assembleDebug.
 ./gradlew assembleDebug
 
 ```
+On Windows, you can also run .\gradlew.bat assembleDebug.
