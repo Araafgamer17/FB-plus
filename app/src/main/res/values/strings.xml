@@ -100,6 +100,11 @@
     <string name="pref_clear_cookies_desc">Delete all stored cookies, WebStorage, and active Facebook sessions</string>
     <string name="pref_reset_settings">Reset All Preferences</string>
     <string name="pref_reset_settings_desc">Restore all FB+ toggles and custom rules to defaults</string>
+    <string name="pref_save_app_folder">Save Downloads to App Files Folder</string>
+    <string name="pref_save_app_folder_desc">Store saved media inside Android/data/com.araafgamer17.fb/files/Downloads</string>
+    <string name="pref_export_scripts">Export CSS &amp; JS to App Files</string>
+    <string name="pref_export_scripts_desc">Write custom.css &amp; custom.js to Android/data/com.araafgamer17.fb/files/Scripts</string>
+    <string name="msg_scripts_exported">Exported scripts to Android/data/com.araafgamer17.fb/files/Scripts</string>
 
     <string name="about_title">FB+ (SlimSocial Edition)</string>
     <string name="about_desc">Lightweight, privacy-first mobile web wrapper inspired by rignaneseleo/SlimSocial-for-Facebook. Zero analytics, zero Firebase, zero background tracking.</string>
